@@ -1,10 +1,13 @@
 package org.example.StudentManagemet;
 
+import java.io.Serializable;
 import java.time.LocalDateTime;
 import java.util.Objects;
 import java.util.regex.Pattern;
 
-public class Student {
+public class Student implements Comparable<Student>, Serializable {
+    private static final long serialVersionUID = 1L;
+
     private int id;
   private String name;
   private int age;
@@ -18,7 +21,11 @@ public class Student {
       this.age = age;
       this.department = department;
       this.email = email;
-      this.createdAt = LocalDateTime.now();
+      this.createdAt = (createdAt != null) ? createdAt : LocalDateTime.now();
+  }
+
+  public Student(int id, String name, int age, Department department, String email){
+      this(id, name, age, department, email, LocalDateTime.now());
   }
 
     public int getId() {
