@@ -130,7 +130,7 @@ public class StudentService implements StudentOperations {
         studentList.stream()
                 .sorted(Comparator.comparingInt(Student::getAge))
                 .limit(5)
-                .forEach(s -> System.out.println(s.getName() + " - " + s.getAge()));
+                .forEach(s -> System.out.println(s.getName() + " -  " + s.getAge()));
     }
 
     private void loadStudentsFromFile() {

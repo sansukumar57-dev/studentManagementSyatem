@@ -2,6 +2,9 @@ package org.example.StudentManagemet;
 
 public enum Department {
     IT("Information Technology"),
+    CS("Computer Science"),
+    CT("Computer Technology"),
+    CBS("Cyber Security"),
     BCA("Bachelor of Computer Application");
 
     private final String fullName;
